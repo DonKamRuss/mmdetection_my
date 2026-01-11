@@ -1,0 +1,7 @@
+metric,count,description
+total_images,2017,Всего изображений
+total_labels,2017,Всего аннотаций
+matching_files,2017,Файлов с обоими типами
+images_without_labels,0,Изображений без аннотаций
+labels_without_images,0,Аннотаций без изображений
+empty_annotations,0,Пустых аннотаций

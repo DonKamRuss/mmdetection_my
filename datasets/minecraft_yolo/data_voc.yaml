@@ -1,0 +1,23 @@
+names:
+- bee
+- chicken
+- cow
+- creeper
+- enderman
+- fox
+- frog
+- ghast
+- goat
+- llama
+- pig
+- sheep
+- skeleton
+- spider
+- turtle
+- wolf
+- zombie
+nc: 17
+path: E:\Yandex_prakt\mmdetection\datasets\minecraft_yolo
+test: test/images
+train: train/images
+val: val/images

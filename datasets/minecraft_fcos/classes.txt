@@ -1,0 +1,17 @@
+sheep
+pig
+cow
+zombie
+chicken
+creeper
+frog
+skeleton
+spider
+fox
+wolf
+goat
+enderman
+turtle
+bee
+llama
+ghast
